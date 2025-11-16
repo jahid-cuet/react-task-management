@@ -1,0 +1,122 @@
+/* Full screen background with gradient */
+.navbar {
+  width: 100%;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+  background-color: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.homeButton {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2575fc;
+  text-decoration: none;
+}
+
+.homeButton:hover {
+  text-decoration: underline;
+}
+
+
+
+.signupContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;   /* full viewport width */
+  height: 100vh;  /* full viewport height */
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+}
+
+/* Card styling */
+.signupCard {
+  background: #fff;
+  padding: 50px 40px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.signupCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Title */
+.signupTitle {
+  margin-bottom: 30px;
+  font-size: 30px;
+  font-weight: 700;
+  color: #333;
+}
+
+/* Form inputs */
+.signupForm input,
+.signupForm select {
+  width: 100%;
+  padding: 14px 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.signupForm input:focus,
+.signupForm select:focus {
+  outline: none;
+  border-color: #2575fc;
+  box-shadow: 0 0 8px rgba(37, 117, 252, 0.5);
+}
+
+/* Submit button */
+.signupForm button {
+  width: 100%;
+  padding: 14px;
+  background: #2575fc;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.signupForm button:hover {
+  background: #6a11cb;
+  transform: translateY(-2px);
+}
+
+/* Bottom text */
+.loginText {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.loginText a {
+  color: #2575fc;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.loginText a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .signupCard {
+    padding: 40px 20px;
+  }
+  .signupTitle {
+    font-size: 26px;
+  }
+}
